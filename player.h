@@ -1,4 +1,3 @@
-
 #ifndef PLAYER_H
 #define PLAYER_H
 
@@ -21,8 +20,4 @@ typedef struct {
 } Player;
 
 void player_init(Player *p);
-void player_update(Player *p, float dt,
-                   int left, int right,
-                   int jump, int roll);
-
-#endif
+void player_updat
