@@ -1,7 +1,7 @@
 
 TARGET = SushiRollDash
 
-OBJS = main.o renderer.o
+OBJS = main.o renderer.o controls.o
 
 BUILD_PRX = 1
 
